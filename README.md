@@ -24,12 +24,18 @@ I've built in production:
 - **[llm-fuzzy-name-matcher](https://github.com/MedalloDenziel/llm-fuzzy-name-matcher)** —
   Multi-layer name matching (exact → first-name → LLM fallback) with a
   human-confirmation step for low-confidence results.
+- **[marketing-landing-page](https://github.com/MedalloDenziel/marketing-landing-page)** —
+  Fully responsive marketing landing page (hero, features, pricing, testimonials,
+  contact) built with Tailwind CSS and vanilla JavaScript.
+- **[contact-form-api-integration](https://github.com/MedalloDenziel/contact-form-api-integration)** —
+  Contact form wired to a real REST API endpoint (Node.js/Express) with server-side
+  validation, rate limiting, and full loading/success/error states.
 
 ## Tech Stack
 
 **Languages:** TypeScript, JavaScript, Python, C/C++ (Embedded)
 **Backend:** Hono (Cloudflare Workers), Prisma ORM, Cloudflare D1 (SQLite), REST APIs
-**Frontend:** React 18, React Router, Redux Toolkit, Tailwind CSS, Radix UI / shadcn
+**Frontend:** React 18, React Router, Redux Toolkit, Tailwind CSS, Bootstrap 5, Radix UI / shadcn
 **AI & Automation:** OpenAI API, Cloudflare AI Gateway, LLM-assisted fuzzy matching
 **Cloud & DevOps:** Cloudflare Workers, R2 Object Storage, Cron Triggers, GitHub Actions, GitHub App (Octokit)
 **APIs & Services:** Google Drive API, SendGrid, WebAuthn (Passkeys), TOTP, AWS S3 (aws4fetch)
